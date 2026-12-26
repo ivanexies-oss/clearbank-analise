@@ -76,8 +76,11 @@ Total de transações inválidas: 5
 
 Repositório no GitHub: [https://github.com/ivanexies-oss/clearbank-analise.git](https://github.com/ivanexies-oss/clearbank-analise.git)
 
-## Estrutura do repositório - mantendo a ordem
-   
-1. [desafio-final.ipynb](desafio-final.ipynb)
-2. [grafico.png](grafico.png)
-3. [README.md](README.md)         
+## Estrutura do repositório
+
+```   
+clearbank-analise/
+├── README.md              - Descrição do projeto
+├── desafio-final.ipynb    - Notebook com o código e saídas salvas
+└── grafico.png            - Gráfico gerado com matplotlib
+```
