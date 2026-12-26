@@ -74,11 +74,13 @@ Total de transações inválidas: 5
 
 ## Link de entrega
 
-Repositório no GitHub: [https://github.com/ivanexies-oss/clearbank-analise](https://github.com/ivanexies-oss/clearbank-analise)
+Repositório no GitHub: [https://github.com/ivanexies-oss/clearbank-analise.git](https://github.com/ivanexies-oss/clearbank-analise.git)
 
 ## Estrutura do repositório
 
+```
 clearbank-analise/
 ├── desafio-final.ipynb   
 ├── grafico.png  
 └── README.md             
+```
