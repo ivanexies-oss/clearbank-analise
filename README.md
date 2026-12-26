@@ -78,9 +78,7 @@ Repositório no GitHub: [https://github.com/ivanexies-oss/clearbank-analise.git]
 
 ## Estrutura do repositório
 
-```
-clearbank-analise/
-├── desafio-final.ipynb   
-├── grafico.png  
-└── README.md             
-```
+clearbank-analise/   
+├─ desafio-final.ipynb   
+├─ grafico.png  
+└─ README.md             
